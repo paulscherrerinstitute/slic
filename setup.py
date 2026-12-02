@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="slic",
-    version="0.2.0",
+    version='0.2.1',
     url="https://gitea.psi.ch/slic/slic",
     description="SwissFEL Library for Instrument Control",
     author="Paul Scherrer Institute",
